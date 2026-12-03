@@ -1,19 +1,62 @@
-# React + Vite
+# 🌤️ atmos – Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive weather application built with React and Vite.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search for cities in Arabic and English.
+- View current weather information.
+- Display temperature, humidity, and wind speed.
+- Switch between dark and light themes.
+- Responsive design for desktop and mobile screens.
 
-## React Compiler
+## 🛠️ Built With
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- Open-Meteo API
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+### 1. Clone the repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/Rahmamohamed29/atmos-weather-app..git
+```
+
+### 2. Open the project folder
+
+```bash
+cd atmos-weather-app
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Set up environment variables
+
+Create a `.env` file in the root directory and add:
+
+```env
+VITE_GEO_URL=https://geocoding-api.open-meteo.com/v1
+VITE_WEATHER_URL=https://api.open-meteo.com/v1
+```
+
+### 5. Run the development server
+
+```bash
+npm run dev
+```
+
+## 🌐 API
+
+Weather data provided by [Open-Meteo](https://open-meteo.com/).
+
+## 📄 License
+
+This project is open source.
